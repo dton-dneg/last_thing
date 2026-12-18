@@ -1,0 +1,22 @@
+{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "1.1.0",
+	"FriendlyName": "DNEG_REAL_CameraToolsUI",
+	"Description": "A UI to simplify Layout's workflow by exposing cinecamera settings in a convinient place",
+	"Category": "DNEG",
+	"CreatedBy": "DNEG Realtime Team",
+	"CreatedByURL": "http://stash/projects/RND_REALTIME_TECH/repos/dneg_real_camera_tools_ui/browse",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"Installed": true,
+	"Modules": [],
+	"Plugins": [
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		}
+	]
+}
